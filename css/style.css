@@ -1,0 +1,1915 @@
+/* ================================================
+            CSS style of Remote ok
+   ================================================ */
+
+body{
+    background-color: rgba(221, 221, 221, 0.171);
+    font-family: system-ui, sans-serif, "Nunito", "Helvetica", Arial, sans-serif;
+}
+
+/* Top button */
+.top-button{
+    width: 100%;
+    display: flex; 
+    justify-content:end;
+    align-items: center;
+    padding: 2px;
+    margin-top: 10px;
+}
+
+/* Health */
+.btn-health {
+    text-decoration: none;
+    border-radius: 12px;
+    cursor: pointer;
+    margin-right: 12px;
+    padding: 8px 12px;
+    border: 2px solid #5656C2;
+    background: #5656C2;
+    color: #ffffff;
+}
+.btn-health a {
+    font-family: sans-serif;
+    font-weight: 800;
+    font-size: 16px;
+    color: #ffffff;
+    text-decoration: none;
+}
+.btn-health:hover {
+    border: 2px solid #0fd9ad;
+    color: #0fd9ad;
+    background-color: #ffffff;
+}
+.btn-health:hover a {
+    color: #0fd9ad;
+    text-decoration: none;
+}
+
+/* Log in */
+.btn-log-in{
+    border-radius: 12px;
+    border: 2px solid;
+    border: 2px solid #000000;
+    padding: 8px 12px;
+    margin-right: 12px;
+}
+.btn-bg-white{
+    background: white;
+}
+.btn-log-in a{
+    font-weight: 800;
+    font-size: 16px;
+    font-family: sans-serif;
+    text-decoration: none;
+    color: #000000;
+}
+.btn-log-in:hover{
+    background-color: #000000;
+}
+.btn-log-in:hover a{
+    color: #ffffff;
+}
+
+/* Block-fillter */
+.block-fillter {
+    display: flex;
+    align-items: center;
+    padding: 10px 0px;
+    margin-top: 25px;
+    font-family: sans-serif;
+    background-color: transparent;
+    box-shadow: none;
+    gap: 8px;   
+}
+
+/* Box Fillter */
+.main-box-fiiter {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    padding: 5px 20px;
+}
+
+/* Main conten */
+.main-conten{
+    width: 1100px;
+    margin: 0 auto;
+}
+
+/* Table Content */
+.table-content{
+    width: 100%;
+    margin-top: 10px;
+}
+
+.job-anouncement-top {
+    width: 72%;
+    margin: 12px auto 8px auto;
+    border: 1px solid #e0e0e0;
+    border-radius: 12px;
+    padding: 15px 20px;
+    display: flex;
+    align-items: center;
+    background-color: #ffffff;
+    justify-content: space-between;
+}
+
+/* Anouncement */
+.job-anouncement{
+    border: 1px solid #e0e0e0;
+    border-radius: 12px;
+    padding: 15px;
+    display: flex; 
+    align-items: center;
+    background-color: #ffffff;
+    max-width: 1100px;
+    box-sizing: border-box;
+    margin: 1px auto; 
+}
+.job-anouncement:hover{
+    background-color: whitesmoke;
+}
+
+/* Text of Anouncement */
+.job-anouncement p{
+    text-align: center; 
+    font-family: system-ui, sans-serif, "Nunito", "Helvetica";
+    font-weight: 800;
+    color: #000000;
+    font-size: 15px; 
+    margin-right: 8.5px;
+    padding-left: 30px;           
+}  
+.underline{
+    text-decoration: underline;
+    padding: 2px;
+}
+
+/* Button of anouncement */
+.button-anouncement{
+    display: flex;
+    align-items: center;
+    gap: 2px;
+    font-family: sans-serif;
+} 
+
+/* Button post a remote jop */
+.btn-post-a-remote-jop {
+    border-radius: 12px;
+    margin-right: 12px;
+    padding: 8px 12px;
+    background-color: #0072b1;
+    border: 2px solid transparent; 
+}
+.btn-post-a-remote-jop:hover {
+    background-color: #ffffff;
+    border: 2px solid #0072b1; 
+}
+.btn-post-a-remote-jop a {
+    color: #ffffff;
+    margin-right: 2px;
+    text-align: center;
+    font-family: sans-serif;
+    font-weight: 800;
+    font-size: 15px;
+    text-decoration: none;
+}
+.btn-post-a-remote-jop:hover a {
+    color: #0072b1;
+}
+.btn-hide-this{
+    border-radius: 12px;
+    background: #ffffff;
+    border: 2px solid #0072b1;
+    padding: 8px 12px;
+    cursor: pointer;
+} 
+.btn-hide-this a{
+    font-family: sans-serif;
+    font-weight: 800;
+    font-size: 15px;
+    color:  #0072b1;
+    text-decoration: none;
+}
+.btn-hide-this:hover a{
+    border-color: #0072b1;
+    color:  #ffffff;
+}
+.btn-hide-this:hover{
+    background-color: #0072b1;
+    color: #ffffff;
+} 
+
+/* Logo */
+.logo {
+    display: flex;
+    align-items: center;
+    position: relative;
+    cursor: zoom-in;
+}
+.logo-img {
+    border-radius: 50%;
+    width: 41px;
+    height: 41px;
+}
+.logo-img:hover { 
+    opacity: 0.7; 
+}
+.logo-img:active { 
+    border: 4px solid rgb(247, 162, 176);
+}
+.logo-img:focus { 
+    border: 4px solid rgb(247, 162, 176); 
+}
+
+/* Chevron-down */
+.down img {
+    margin-left: 5px;
+    width: 15px;
+    height: 15px;
+}
+
+/* Logo Dropdown */
+#logo-dropdown {
+    width: 515px;
+    max-height: 80vh;
+    overflow-y: auto;
+    background-color: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.15);
+    position: absolute;
+    top: 55px;
+    left: 0;
+    z-index: 999;
+    padding: 10px 0;
+    display: none;
+}
+#logo-dropdown.active { 
+    display: block; 
+}
+.logo-dd-top {
+    display: flex;
+    gap: 40px;
+    padding: 10px 15px 14px;
+    margin-bottom: 5px;
+}
+.logo-dd-top a {
+    font-size: 16px;
+    /* font-weight: 400; */
+    text-decoration: none;
+    color: #333;
+    padding: 6px 10px;
+    border-radius: 12px;
+}
+.logo-dd-top a:hover { 
+    background-color: #0072b1; 
+}
+
+/* Dividers*/
+.section-divider {
+    display: flex;
+    align-items: center;
+    margin: 8px 10px 4px;
+    gap: 8px;
+    font-weight: 800;
+    font-size: 12px;
+    white-space: nowrap;
+    color: #333;
+}
+.section-divider::after {
+    content: '';
+    flex: 1;
+    height: 0.7px;
+    background-color: #ededed;
+    opacity: 0.8px;
+}
+
+/* grid */
+.logo-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    padding: 2px 5px;
+}
+.logo-grid a {
+    font-size: 16px;
+    font-weight: 500;
+    text-decoration: none;
+    color: #0f1115;
+    padding: 6px 10px;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+.logo-grid a:hover { 
+    background-color: #0072b1;
+    border-radius: 12px;
+}
+
+/* Search */
+.search {
+    align-items: center;
+    position: relative;
+    display: flex;
+    flex-shrink: 0;
+}
+#search-type {
+    cursor: cell;
+    border: 2px solid #ddd;
+    border-radius: 50px;
+    padding: 12px 40px 12px 14px;
+    font-size: 16px;
+    font-weight: 800;
+    width: 195px;
+    height: 43px;
+    background-color: white;
+    outline: none;
+    margin-right: 0;
+    box-sizing: border-box;
+}
+#search-type:hover{
+    background-color: whitesmoke;   
+}
+#search-type::placeholder {
+    color: black;
+    opacity: 1;
+}
+#search-type:active {
+    border: 4px solid rgb(235, 144, 159);
+}
+#search-type:focus {
+    border: 4px solid rgb(235, 144, 159);
+}
+.dropdown-option img{
+    position: absolute;
+    right: 15px;
+    top: 50%;
+    width: 15px;
+    height: 15px;
+    transform: translateY(-50%);
+    pointer-events: none;
+    display: flex;
+    align-items: center;
+}
+#search-chevron-down {
+    position: absolute;
+    right: 12px;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 12px;
+    height: 12px;
+    padding: 0;
+    pointer-events: none; 
+}
+#search-option {
+    z-index: 1000;
+    position: absolute;
+    top: 45px;
+    left: 0;
+    border-radius: 12px;
+    box-shadow: 0 6px 15px rgba(0,0,0,0.10);
+    width: 410px;
+    background-color: whitesmoke;
+    display: none;
+    max-height: 450px;
+    overflow-y: scroll;
+}
+#search-option .search-option {
+    padding: 10px 20px;
+    cursor: cell;
+    font-size: 16px;
+    font-weight: 800;
+}
+#search-option .search-option:hover {
+    background-color:  #ebf0f0;
+    border-radius: 13px;
+}
+
+/* Location */
+.location {
+    display: flex;
+    align-items: center;
+    position: relative;
+    flex-shrink: 0;
+}
+#location-type {
+    border: 2px solid #ccc;
+    border-radius: 50px;
+    padding: 9px 36px 9px 14px;
+    font-size: 16px;
+    font-weight: 800;
+    width: 165px;
+    height: 43px;
+    background-color: white;
+    outline: none;
+    cursor: cell;
+    margin-right: 0;
+    box-sizing: border-box;
+}
+#location-chevron-down {
+    position: absolute;
+    right: 2px;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 12px;
+    height: 12px;
+    padding: 0;
+    cursor: cell;
+}
+#location-type:hover{
+    background-color: whitesmoke;
+}
+#location-chevron-down img {
+    transition: transform 0.2s ease;
+}
+#location-type::placeholder {
+    color: black;
+    opacity: 1;
+}
+#location-type:active {
+    border: 4px solid rgb(235, 144, 159);
+}
+#location-type:focus {
+    border: 4px solid rgb(235, 144, 159);
+}
+
+/* Dropdown Location*/
+.location-selecte {
+    display: none;
+    position: absolute;
+    top: 45px;
+    left: 0;
+    background-color:whitesmoke;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.15);
+    width: 433px;
+    max-height: 450px;
+    overflow-y: auto;
+    z-index: 999;
+    padding: 5px 0;
+    cursor: cell;
+}
+.location-selecte.active {
+    display: block;
+}
+.location-selecte .select {
+    padding: 8px 14px 4px;
+    font-weight: 800;
+    font-size: 12px;
+    color: #000;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    cursor: cell;
+}
+
+/* Options */
+.location-option {
+    padding: 8px 14px;
+    font-size: 16px;
+    cursor: pointer;
+    color: black;
+    font-weight: 800;
+    cursor: cell;
+}
+.location-option:hover {
+    background-color:  #ebf0f0;
+    border-radius: 13px;
+}
+
+/* Salary */
+.salary {
+    align-items: center;
+    position: relative;
+    display: flex;
+    flex-shrink: 0;
+}
+#salary-type {
+    border: 2px solid #ccc;
+    border-radius: 50px;
+    padding: 9px 36px 9px 14px;
+    font-size: 18px;
+    font-family: system-ui, sans-serif;
+    font-weight: 700;
+    width: 165px;
+    height: 43px;
+    background-color: white;
+    outline: none;
+    cursor: cell;
+    margin-right: 0;
+    box-sizing: border-box;
+}
+#salary-type:hover{
+    background-color: whitesmoke;
+}
+#salary-chevron-down {
+    position: absolute;
+    right: 12px;
+    top: 40%;
+    transform: translateY(-50%);
+    width: 12px;
+    height: 12px;
+    padding: 0;
+    pointer-events: none;
+    z-index: 999;
+}
+#salary-type::placeholder {
+    color: black;
+    opacity: 1;
+}
+#salary-range {
+    display: flex;
+    margin-bottom: 10px;
+    justify-content: space-between;
+    font-size: 16px;
+    font-weight: bold;
+}
+.salary-item {
+    display: none; 
+    position: absolute;
+    top: 45px;
+    left: 0;
+    background: white;
+    border: 2px solid #ccc;
+    border-radius: 12px;
+    padding: 10px;
+    width: 200px;
+    z-index: 999;
+    cursor: cell;
+}
+.salary-item.open {
+    display: block;
+}
+#salary-type:active{
+    border: 4px solid rgb(235, 144, 159);
+}
+#salary-type:focus{
+    border: 4px solid rgb(235, 144, 159);
+}
+
+/* Benefits */
+.benefits {
+    display: flex;
+    align-items: center;
+    position: relative;
+    flex-shrink: 0;
+}
+.benefits-item {
+    position: relative;
+    display: flex;
+    align-items: center;
+}
+#benefits-type {
+    border: 2px solid #ccc;
+    border-radius: 50px;
+    padding: 9px 36px 9px 14px;
+    font-size: 18px;
+    font-family: system-ui, sans-serif;
+    font-weight: 700;
+    width: 165px;
+    height: 42px;
+    background-color: white;
+    outline: none;
+    cursor: cell;
+    margin-right: 0;
+    box-sizing: border-box;
+}
+#benefits-type:hover{
+    background-color: whitesmoke;
+}
+#benefits-chevron-down {
+    position: absolute;
+    right: 12px;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 12px;
+    height: 12px;
+    padding: 0;
+    pointer-events: none;
+}
+#benefits-type::placeholder {
+    color: black;
+    opacity: 1;
+}
+#benefits-type:active {
+   border: 4px solid rgb(235, 144, 159);
+}
+#benefits-type:focus {
+    border: 4px solid rgb(235, 144, 159);
+}
+
+/* Dropdown Benefits*/
+#benefits-option {
+    display: none;
+    position: absolute;
+    top: 45px;
+    left: 0;
+    background-color: whitesmoke;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.15);
+    width: 400px;
+    max-height: 500px;
+    overflow-y: auto;
+    z-index: 999;
+    padding: 5px 0;
+    cursor: cell;
+}
+#benefits-option.active {
+    display: block;
+}
+
+/* Options */
+.benefits-option {
+    padding: 8px 14px;
+    font-size: 16px;
+    cursor: cell;
+    color: black;
+    font-weight: 800;
+}
+.benefits-option:active {
+    background-color: #f5f5f5;
+}
+.benefits-option.selected {
+    background-color: #e0f0ff;
+    font-weight: 800;
+}
+.benefits-option:hover{
+    background-color:  #ebf0f0;
+    border-radius: 13px;
+}
+
+/* Sort by */
+.sort-by{
+    margin-left: auto;
+}
+.sortby {
+    border: 2px solid #ccc;
+    color: black;
+    border-radius: 20px;
+    padding: 8px 22px;
+    background-color: white;
+    cursor: cell;
+    outline: none;
+    font-size: 17px;
+    font-family: system-ui, sans-serif;
+    font-weight: 700;
+    width: 165px;
+    height: 42px;
+    appearance: none; 
+}
+.main-box-fiiter {
+    overflow: visible;
+}
+td {
+    overflow: visible;
+}
+table {
+    overflow: visible;
+}
+
+/* Box fillter */
+.box-fillter {
+    display: inline-flex;
+    align-items: center;
+    border-radius: 12px;
+    border: 2px dashed #ccc;
+    padding: 6px 12px;
+    cursor: cell;
+    filter: saturate(0);
+    opacity: 0.7;
+    position: relative;  
+}
+.box-fillter:hover {
+    opacity: 1;
+    background-color: rgb(238, 233, 233);
+}
+.box-fillter a{
+    color: rgb(55, 54, 54);
+    font-size: 16px;
+    font-weight: 900;
+    font-family: sans-serif;
+}
+
+/*tooltips */
+.box-fillter::before {
+    content: '';
+    position: absolute;
+    bottom: -12px; 
+    left: 50%;
+    transform: translateX(-50%);
+    border-width: 0 10px 14px 10px;
+    border-style: solid;
+    border-color: transparent transparent white transparent;
+    pointer-events: none;
+    opacity: 0;
+    transition: opacity 0.2s ease;
+    z-index: 9999;
+    filter: drop-shadow(0 -2px 2px rgba(0,0,0,0.08));
+}
+.box-fillter:hover::before {
+    opacity: 1;
+}
+.box-fillter::after {
+    content: attr(data-tooltip);
+    position: absolute;
+    bottom: -38px;
+    left: 50%;
+    transform: translateX(-50%);
+    background-color: white;
+    color: #333;
+    font-size: 12px;
+    font-weight: 500;
+    white-space: nowrap;
+    padding: 6px 12px;
+    border-radius: 20px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.15);
+    pointer-events: none;
+    opacity: 0;
+    transition: opacity 0.2s ease;
+    z-index: 9999; 
+}
+.box-fillter:hover::after {
+    opacity: 1;
+}
+
+/* Box Job */
+.box-job{
+    width: 100%;
+    display: flex;
+    border: 2px solid #ffffff;
+    border-radius: 12px;
+    align-items: center;
+    margin-top: 10px;
+    background-color: #ffffff;
+}
+.box-bg-blue{
+     background-color: #5dc6c7;
+}
+.box-bg-blue:hover{
+    background-color: #8fd9da;
+}
+.box-bg-blue-blue{
+    background-color: #0072b1;
+}
+.box-bg-blue-blue:hover{
+    background-color: #aadafe;
+}
+.logo-job{
+    display: flex;
+    align-items: right;
+    border-radius: 15px;
+    padding: 10px 15px;
+}
+.logo-job img{
+    border-radius: 50%;
+    width: 60px;
+    height: 60px;
+    background-color: #000000;
+    border: 2px solid #ddd ;
+    object-fit: cover;
+}
+.job-title{
+    color: white;
+}
+.job-title h1{
+    font-size: 17px;
+    color: #ffffff;
+    font-weight: 800;
+    margin-bottom: 10px; 
+}
+.job-title p{
+    font-family: sans-serif;
+    font-size: 14px;
+    color: #ffffff;
+    margin: 0 auto;
+}
+.btn-job{
+    display: flex;        
+    align-items: center;
+    padding: 15px 25px;
+    margin-left: auto;
+    gap: 5px;
+}
+.ad {
+    color: #fff;
+    font-size: 10px;
+    font-family: sans-serif;
+    opacity:0.5;
+}
+
+/* Button signup */
+.btn-signup {
+    background-color: white;
+    color: #000000;
+    text-decoration: none;
+    padding: 12px 22px;
+    border-radius: 12px;
+    font-family: system-ui, sans-serif; 
+    font-weight: 800;
+    font-size: 18px;
+    opacity:1;
+}
+.title-name {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+.btn-verified{
+    background: #36e67f;
+    color: white;
+    font-family: system-ui, sans-serif; 
+    font-size: 13px;
+    font-weight: 800;
+    padding: 3px 8px;
+    border-radius: 3px;
+}
+.company-name {
+    color:#ffffff;
+    font-size: 18px;
+    font-weight: 400;
+}
+
+/* Button tags */
+.btn-tags{
+    color: #353434;
+    display: flex;
+    font-size: 13px;
+    font-family: system-ui, sans-serif;
+    text-align: center;
+    gap: 5px;
+    margin-bottom: 8px;
+}
+.btn-tag{
+    font-family: system-ui, sans-serif;
+    text-align: center;
+    border: 2px solid #ffffff;
+    border-radius: 20px;
+    background-color: #ffffff;
+    padding: 0px 5px;
+}
+
+/* Button fills */
+.btn-fills{
+    margin-right: auto;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+.btn-b{
+    display: flex;
+    align-items: center;
+    vertical-align: middle;
+    margin-left: 200px;
+}
+.btn-fill{
+    cursor: cell;
+    border: 2px solid #ffffff;
+    border-radius: 12px;
+    background-color: #ffffff;
+    padding: 5px;
+    color:  #0072b1;
+    font-weight: 800;
+    font-size: 12px;
+    font-family: system-ui, sans-serif;
+    text-align: center;
+    display: flex;
+    position: relative;
+}
+
+/* Tooltip box */
+.btn-fill::after {
+    content: attr(data-tooltip);
+    position: absolute;
+    bottom: -46px;
+    left: 50%;
+    transform: translateX(-50%);
+    background-color: white;
+    color: #333;
+    font-size: 12px;
+    font-weight: 500;
+    white-space: nowrap;
+    padding: 6px 12px;
+    border-radius: 20px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.15);
+    pointer-events: none;
+    opacity: 0;
+    transition: opacity 0.2s ease;
+    z-index: 9999;
+}
+.btn-fill:hover::after,
+.btn-fill:hover::before {
+    opacity: 1;
+}
+.btn-fills,
+.btn-b {
+    overflow: visible;
+}
+
+/* Time */
+.time{
+    color: #ffffff;
+    font-size: 14px;
+    font-family: system-ui, sans-serif;
+    margin-left: 50px;
+}
+
+/* Button job apply */
+.btn-job-apply {
+    display: none;
+    background-color: #0072b1;
+    color: #ffffff;
+    border: none;
+    padding: 10px 50px;
+    
+    width: auto;
+    border-radius: 12px;
+    font-family: system-ui, sans-serif; 
+    font-weight: bolder;
+    font-size: 18px;
+    text-decoration: none;
+    text-align: center;
+    margin-left:  35px;
+    white-space: nowrap;
+    flex-shrink: 0;       
+    align-self: center;
+}
+.box-job:hover .btn-job-apply {
+    display: flex;        
+    align-items: center;
+}
+
+/* img title */
+.title-img{
+    display: flex;
+}
+.title-img p{
+    color: #111111;
+    font-family: sans-serif;
+    font-size: 18px;
+    margin-left: 0;
+    margin-right: 10px;  
+}
+.title-img img{
+    width: 30px;
+}
+.box-border{
+    border: #d4d2d2 solid 1px;
+    border-radius: 12px;
+}
+.box-border:hover{
+    background-color: whitesmoke;
+}
+.btn-b2{
+    font-weight: 800;
+    font-size: 12px;
+    font-family: system-ui, sans-serif;
+    display: flex;
+    align-items: center;
+    margin-left: 150px;
+    color:black ;
+}
+.btn-fill-black{
+    color: #000;
+    border-radius: 12px solid  #000;
+    border: #000 solid 2px;
+    margin-right: 10px;
+}
+.btn-fill-black:hover{
+    background-color:#000;
+    color: #ffffff;
+    border: #000 solid 2px;
+}
+
+/* Photo card */
+.photo-card{
+    display: flex;
+    align-items: center;
+    gap: 40px;
+    margin-top: 20px;
+    border-radius: 16px;
+    padding-right: 5px;
+    width: 100%; 
+}
+.photo-card:hover{
+    background-color: whitesmoke;
+}
+.photo {
+    flex: 0 0 45%;
+    max-width: 70%;
+}
+.photo img{
+    width: 100%;
+    max-width: 700px;
+    max-height: 300px;
+    height: auto;
+    border-radius: 12px;
+    display: block;
+    object-fit: cover;
+}
+.text-card{
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    gap: 2px;
+}
+.text-card h2{
+    font-family: system-ui, sans-serif;
+    font-weight: 800;
+    font-size: 22px;
+    color: black;
+    line-height: 1.4;
+    vertical-align: top;
+}
+.text-card p{
+    font-family: system-ui, sans-serif;
+    font-weight: 400;
+    font-size: 17px;
+    color: #333;
+    margin: 0;
+    line-height: 1.6;
+}
+.stars {
+    font-size: 18px;
+    color: #f5a623;
+    font-family: system-ui, sans-serif;
+    font-weight: 600;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    justify-content: center;
+}
+.stars ★,
+.stars {
+    color: #f5a623; 
+}
+.stars span {
+    color: #111;
+    font-size: 15px;
+}
+.btn-get-instant-access{
+    display: block;
+    background-color: #1a85c8;
+    color: white;
+    font-family: system-ui, sans-serif;
+    font-size: 18px;
+    font-weight: 700;
+    text-align: center;
+    padding: 15px 0px;
+    border-radius: 10px;
+    width: 100%;
+    cursor: pointer;
+    text-decoration: none;
+    transition: background-color 0.2s;
+}
+
+/*Main-conten2*/
+.main-conten2{
+    width: 50%;
+    margin: 0 auto;
+}
+
+/*table-conten2*/
+.table-content2{
+    width:96%;
+    margin-bottom: 200px;
+}
+
+/* Box Job2 */
+.box-job2{
+    width: 104%;
+    display: flex;
+    border: 2px solid #ffffff;
+    border-radius: 12px;
+    align-items: center;
+    margin-top: 10px;
+    background-color: #ffffff;
+}
+.box-border2{
+    border: #d4d2d2 solid 1px;
+    border-radius: 12px;
+}
+.box-border2:hover{
+    background-color: whitesmoke;
+}
+.btn-job-apply2 {
+    display: none;
+    background-color: #0072b1;
+    color: #ffffff;
+    border: none;
+    padding: 10px 50px;
+    width: auto;
+    border-radius: 12px;
+    font-family: system-ui, sans-serif; 
+    font-weight: bolder;
+    font-size: 18px;
+    text-decoration: none;
+    text-align: center;
+    margin-left:  35px;
+    white-space: nowrap;
+    flex-shrink: 0;       
+    align-self: center;
+}
+.box-job2:hover .btn-job-apply2{
+    display: flex;        
+}
+.job-title2{
+    color: white;
+}
+.job-title2 h1{
+    font-size: 17px;
+    color: #ffffff;
+    font-weight: 800;
+    margin-bottom: 10px;
+}
+.job-title2 p{
+    font-family: sans-serif;
+    font-size: 14px;
+    color: #ffffff;
+    margin: 0 auto;
+}
+.btn-tags2{
+    color: #353434;
+    display: flex;
+    font-size: 13px;
+    font-family: system-ui, sans-serif;
+    text-align: center;
+    gap: 5px;
+    margin-bottom: 8px;
+}
+.btn-tag2{
+    font-family: system-ui, sans-serif;
+    text-align: center;
+    border: 2px solid #ffffff;
+    border-radius: 20px;
+    background-color: #ffffff;
+    padding: 3px;
+}
+.box-border2{
+    border: #d4d2d2 solid 1px;
+    border-radius: 12px;
+}
+.box-border2:hover{
+    background-color: whitesmoke;
+}
+.main-box-fiiter2{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+.box-fillter2 {
+    cursor: cell;
+    display: inline-flex;
+    align-items: center;
+    border-radius: 12px;
+    border: 2px dashed #ccc;
+    padding: 10px 12px;
+    cursor: pointer;
+    background-color: #f8f5f5;
+}
+.box-fillter2:hover {
+    background-color: rgb(238, 233, 233);
+}
+.box-fillter2 a{
+    color: #ccc;
+    font-size: 16px;
+    font-weight: bolder;
+    font-family: sans-serif;
+}
+.btn-fill-black2{
+    color: #000;
+    border-radius: 12px solid  #000;
+    border: #000 solid 2px;
+    margin-right: 10px;
+}
+.btn-fill-black2:hover{
+    background-color: #000;
+    color: #ffffff;
+    border: #000 solid 2px;
+}.btn-b22{
+    font-weight: 800;
+    font-size: 12px;
+    font-family: system-ui, sans-serif;
+    display: flex;
+    align-items: center;
+    margin-left: 150px;
+    color:black ;  
+}
+.title-img2{
+    display: flex;
+}
+.title-img2 p{
+    color: #111111;
+    font-family: sans-serif;
+    font-size: 18px;
+    margin-left: 0;
+    margin-right: 10px;  
+}
+.title-img2 img{
+    width: 30px;
+}
+
+/* Footer */
+.footer {
+    width: 100%;
+    padding: 15px 30px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+    background-color: white;
+    border-top: 1px solid #d5d1d1;
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    z-index: 100;
+}
+.footer span {
+    color: #0f1115;
+    font-size: 18px;
+    font-weight: 300;
+    vertical-align: middle;
+    white-space: nowrap;
+}
+.footer-input {
+    text-align: left;
+    font-weight: 700;
+    font-size: 15px;
+    background-color: rgb(251, 249, 249);
+    font-family: system-ui, sans-serif;
+    padding: 8px 5px;
+    width: 180px;
+    border: 1px solid #ddd;
+    border-radius: 12px ;
+    outline: none;
+}
+.footer-input::placeholder {
+    color: #111;
+    padding: 5px 5px;
+    text-align: left;
+}
+.footer-input:active {
+    border: 4px solid rgb(250, 174, 187);
+}
+.footer-input:focus {
+    border: 4px solid  rgb(250, 174, 187);
+}
+.btn-subscribe {
+    background-color: #0072b1;
+    border: 2px solid #0072b1;
+    color: white;
+    font-family: system-ui, sans-serif;
+    font-size: 16px;
+    font-weight: 700;
+    text-align: center;
+    padding: 8px 5px;
+    border-radius: 12px;
+    text-decoration: none;
+}
+.btn-subscribe:hover{
+    border: 2px solid #0072b1 transparent; 
+    background-color: #ffffff;
+    color: #0072b1;
+}
+
+/*Job Deatail */
+.card-dropdown{
+    position: relative;
+    margin: auto;
+    align-items: flex-start;
+    border: 1px solid #ccc;
+    gap: 32px;
+    max-width: 960px;
+    height: 90%;
+    margin-top: 0;
+    margin: 0 auto;
+    padding: 50px;
+    background: linear-gradient(to bottom, rgb(89, 149, 217) 0%, #ffffff 10%);
+}
+.card-dropdown {
+    display: none;
+}
+.card-dropdown.open {
+    display: flex;
+}
+.detail-job {
+    display: flex;
+    align-items: flex-start;
+    gap: 32px;
+    max-width: 2300px;
+    min-height: 2050px;
+    margin: 0 auto;
+    padding: 50px;
+}
+
+/* Left detail */
+.left-detail {
+    flex: 1 1 0;
+    min-width: 0;
+}
+.title-detail-job {
+    font-size: 28px;
+    color: #000;
+    font-weight: 700;
+    margin-bottom: 6px;
+    letter-spacing: 1.8;
+}
+.left-detail a {
+    font-weight: 700;
+    line-height: 1.7;
+}
+.left-detail h1 { 
+    font-family: sans-serif;
+    font-size: 26px;
+    font-weight: 800;
+    color: #111;
+    line-height: 1.7;
+    margin-bottom: 25px;
+}
+.left-detail p {
+    font-size: 18px;
+    color: #111;
+    line-height: 1.7;
+    margin-bottom: 16px;
+}
+.left-detail p strong {
+    font-weight: 700;
+    color: #111;
+}
+.left-detail h2 {
+    font-size: 20px;
+    font-weight: 800;
+    color: #111;
+    margin: 24px 0 12px;
+}
+.left-detail ul {
+    list-style: disc;
+    padding-left: 20px;
+    margin-bottom: 8px;
+}
+.left-detail ul li {  
+    color: #333;
+    line-height: 1.7;
+    margin-bottom: 4px;
+    padding-left: 4px;
+    font-size: 18px;
+}
+
+/* Right detail*/
+.right-detail {
+    flex: 0 230px;
+    width: 210px;
+    background-color: #0072b1;
+    border-radius: 16px;
+    padding: 28px 20px 24px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+.logo-card{
+    border-radius: 50%;
+    width: 120px;
+    height: 120px;
+    background-color: #fff;
+}
+
+/* img Logo Card */
+.logo-card img{
+    width: 110px;
+    height: 110px;
+    border-radius: 50%;
+    justify-content: center;
+    margin-top: 5px;
+}
+
+/* Card Name */
+.name-card {
+    font-size: 28px;
+    font-weight: 700;
+    color: #fff;
+    letter-spacing: 0.04em;
+    line-height: 1.3;
+    margin-bottom: 16px;
+}
+
+/*  Link */
+.link-card {
+    font-size: 18px;
+    color: #fff;
+    text-decoration: underline;
+    text-underline-offset: 2px;
+    margin-bottom: 16px;
+    display: block;
+}
+
+/* Apply now button */
+.btn-apply-now {
+    width: 100%;
+    padding: 13px 0;
+    background: #fff;
+    color: #1a85c8;
+    font-size: 15px;
+    font-weight: 700;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    margin-bottom: 12px;
+}
+
+/* Share Job */
+.share-job {
+    font-size: 18px;
+    color: #ffffff;
+    margin-bottom: 10px;
+}
+
+/* QR */
+.qr{
+    background-color: #fff;
+    padding: 20px;
+    margin-bottom: 20px;
+}
+.qr img{
+    width: 80px;
+}
+
+/* Short url */
+.short-url {
+    display: block;
+    width: 100%;
+    padding: 10px 0;
+    background: #ffffff;
+    color: #0072b1;
+    font-size: 14px;
+    font-weight: 600;
+    border-radius: 8px;
+    text-decoration: none;
+}
+
+/* Applay card */
+.apply-card {
+    background: #fff;
+    border: 1px solid #ccc;
+    border-radius: 12px;
+    text-align: center;
+    align-items: center;
+    font-size: 12px;
+    padding: 20px;
+    width: 85%;
+    margin-top: 30px;
+    position: absolute;
+}
+.apply-card-title {
+    font-size: 30px;
+    font-weight: 900;
+    margin-bottom: 16px;
+}
+.apply-card-link {
+    font-family: sans-serif;
+    display: block;
+    font-size: 16px;
+    font-weight: 500;
+    color: #000;
+    text-decoration: underline;
+    text-underline-offset: 2px;
+    margin-bottom: 24px;
+}
+.apply-card-btn {
+    display: block;
+    width: 100%;
+    padding: 16px 0;
+    font-family: sans-serif;
+    background: #0072b1;
+    color: #fff;
+    font-size: 18px;
+    font-weight: 700;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    text-decoration: none;
+}
+.apply-card-btn:hover{
+    color:#0072b1;
+    background-color: #ffffff;
+}
+
+/* ================================================
+    STYLES Normalizes browser defaults and prevents 
+   common layout issues across all elements
+   ================================================ */
+*, *::before, *::after { 
+    box-sizing: border-box; 
+}
+body { 
+    overflow-x: hidden; 
+    margin: 0; padding: 0; 
+}
+table { 
+    table-layout: fixed; 
+}
+td { 
+    word-break: break-word; 
+}
+
+/* ================================================
+   RESPONSIVE STYLES - Laptop
+   ================================================ */
+@media (max-width: 1024px) {
+    .sticky-bar  { 
+    width: 95%; 
+    }
+    .main-conten { 
+    width: 95%; 
+    }
+}
+
+/* ================================================
+   RESPONSIVE STYLES - iPad / Tablet 
+   ================================================ */
+@media (max-width: 768px) {
+
+    /* Top bar */
+    .top-button {
+        justify-content: flex-end;
+        padding: 6px 10px;
+        gap: 6px;
+    }
+    .btn-health { 
+        display: none !important; 
+    }
+    .btn-post-a-remote-jop,
+    .btn-log-in { 
+        padding: 6px 10px; 
+        border-radius: 8px; }
+    .btn a, 
+    .btn-log-in a { 
+        font-size: 13px; 
+    }
+    .sticky-bar {
+        width: 100%;
+        padding: 0;
+        box-shadow: 0 2px 6px rgba(0,0,0,0.10);
+    }
+
+    /* Block fiiter */
+    .block-fillter {
+        display: flex !important;
+        flex-wrap: nowrap !important;
+        overflow-x: auto;
+        gap: 6px;
+        padding: 8px 10px;
+        -ms-overflow-style: none;
+        scrollbar-width: none;
+        align-items: center;
+        background-color: #fff;
+    }
+    .block-fillter::-webkit-scrollbar { 
+        display: none; 
+    }
+    .logo { 
+        flex-shrink: 0; 
+    }
+    .logo-img { 
+        width: 34px; 
+        height: 34px; 
+    }
+    #cheveron-down { 
+        padding: 6px; 
+        width: 12px; 
+        height: 12px; 
+    }
+
+    /* Search, Location, Salary, Benefits */
+    .search, 
+    .location, 
+    .Salary, 
+    .benefits, 
+    .sort-by { 
+        flex-shrink: 0; 
+    }
+    #search-type, 
+    #location-type, 
+    #salary-type, 
+    #benefits-type {
+        width: 100px; 
+        font-size: 12px;
+        padding: 7px 26px 7px 10px; 
+        height: 34px;
+        border-radius: 20px; 
+        margin-right: 0;
+    }
+
+    /* Chevron down */
+    .sortby { width: 100px; 
+        font-size: 12px; 
+        padding: 7px 10px; 
+        height: 34px; 
+    }
+    #search-chevron-down  { 
+        top: 10px; 
+        right: 8px; 
+        width: 11px; 
+        padding: 0; 
+    }
+    #location-chevron-down,
+    #salary-chevron-down,
+    #benefits-chevron-down { 
+        right: 6px; width: 11px; 
+        padding: 0; 
+    }
+    .sort-by { 
+        margin-left: auto; 
+    }
+
+    /* Main box */
+    .main-box-fiiter {
+        flex-wrap: nowrap !important;
+        overflow-x: auto;
+        gap: 6px;
+        padding: 6px 10px;
+        -ms-overflow-style: none;
+        scrollbar-width: none;
+    }
+    .main-box-fiiter::-webkit-scrollbar { 
+        display: none; 
+    }
+
+    /* Box fillter */
+    .box-fillter { 
+        flex-shrink: 0; 
+        padding: 5px 10px; 
+        white-space: nowrap; 
+    }
+    .box-fillter a { 
+        font-size: 13px; 
+    }
+
+    /* Main Conten */
+    .main-conten {
+        width: 100%; 
+        padding: 0 8px; 
+    }
+
+    /* Table conten */
+    .table-content, .table-content2 { 
+        width: 100%; 
+        margin: 4px 0; 
+    }
+
+    /* Job anouncement */
+    .job-anouncement { 
+        display: none !important; }
+    .job-anouncement-top { 
+        display: none !important; 
+    }
+
+    /* Box job */
+    .box-job,
+    .box-job2 {
+        width: 100%;
+        display: flex;
+        flex-wrap: nowrap;       
+        align-items: center;
+        padding: 10px 8px;
+        gap: 0;
+        overflow: hidden;
+    }
+    .logo-job {
+        flex: 0 0 52px;
+        padding: 0 8px 0 4px;
+    }
+    .logo-job img {
+        width: 42px;
+        height: 42px;
+        border-radius: 50%;
+        object-fit: cover;
+    }
+    .job-title,
+    .job-title2 {
+        flex: 1 1 0;
+        min-width: 0;
+        overflow: hidden;
+    }
+    .title-name {
+        display: flex;
+        align-items: center;
+        gap: 6px;
+        flex-wrap: nowrap;
+        min-width: 0;
+    }
+    .title-name h1 {
+        font-size: 13px !important;
+        font-weight: 700;
+        margin: 0 0 2px 0;
+        white-space: nowrap;
+        overflow: hidden;
+        text-overflow: ellipsis;
+        flex: 1 1 0;
+        min-width: 0;
+    }
+    .btn-verified {
+        flex-shrink: 0;
+        font-size: 10px;
+        padding: 2px 5px;
+        white-space: nowrap;
+    }
+
+    /* Company name */
+    .company-name {
+        font-size: 12px !important;
+        white-space: nowrap;
+        overflow: hidden;
+        text-overflow: ellipsis;
+        margin: 1px 0;
+    }
+
+    /* Button tags*/
+    .btn-tags,
+    .btn-tags2 {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 3px;
+        margin: 3px 0 0;
+    }
+    .btn-tag,
+    .btn-tag2 {
+        font-size: 10px;
+        padding: 1px 5px;
+        white-space: nowrap;
+    }
+
+    /* Title img  */
+    .title-img,
+    .title-img2 {
+        display: flex;
+        align-items: center;
+        gap: 4px;
+        flex-wrap: nowrap;
+    }
+    .title-img p,
+    .title-img2 p {
+        font-size: 13px !important;
+        margin: 2px 0;
+        white-space: nowrap;
+        overflow: hidden;
+        text-overflow: ellipsis;
+    }
+    .title-img img,
+    .title-img2 img { 
+        width: 28px; 
+    }
+    .btn-b, .btn-b2, .btn-b22, .btn-fills {
+        flex: 0 0 auto;
+        margin-left: 6px !important;
+        display: flex;
+        flex-direction: column;
+        align-items: flex-end;
+        gap: 4px;
+    }
+    .btn-fill {
+        font-size: 10px;
+        padding: 3px 7px;
+        white-space: nowrap;
+        display: block;
+    }
+
+    /* Time */
+    .time {
+        flex: 0 0 auto;
+        font-size: 11px;
+        margin-left: 6px !important;
+        white-space: nowrap;
+        align-self: center;
+    }
+
+    /* Apply button */
+    .btn-job-apply,
+    .btn-job-apply2 {
+        display: block !important;
+        flex: 0 0 auto;
+        margin-left: 6px !important;
+        padding: 7px 22px;
+        font-size: 12px;
+        width: auto;
+        border-radius: 8px;
+        white-space: nowrap;
+        align-self: center;
+    }
+
+    /* Button job */
+    .btn-job {
+        flex: 0 0 auto;
+        margin-left: auto;
+        padding: 6px 8px;
+    }
+    .btn-signup { 
+        font-size: 13px; 
+        padding: 7px 12px; 
+    }
+    .ad { 
+        font-size: 9px; 
+    }
+
+    /* Photo Card*/
+    .photo-card {
+        flex-direction: column;
+        width: 100%;
+        padding: 12px 8px;
+        gap: 12px;
+    }
+    .photo { 
+        flex: unset; 
+        max-width: 100%; 
+        width: 100%; 
+    }
+    .photo img { 
+        max-width: 100%; 
+        max-height: 180px; 
+    }
+    .text-card h2 { 
+        font-size: 18px; 
+    }
+    .text-card p  { 
+        font-size: 13px; 
+    }
+    .btn-get-instant-access { 
+        font-size: 14px; padding: 11px 0; 
+    }
+    .second-content { 
+        width: 100%;
+    }
+    .box-job2 { width: 100%; }
+    .box-magain { margin-bottom: 80px; }
+
+    /* Job Detail*/
+    .detail-job {
+        flex-direction: column;
+        padding: 14px 10px;
+        gap: 16px;
+        min-height: unset;
+    }
+    .right-detail {
+        width: 100%; flex: unset; 
+        }
+    .card-dropdown { 
+        padding: 14px 8px; 
+    }
+    .apply-card { 
+        position: static; width: 100%; 
+    }
+    .left-detail h1 { 
+        font-size: 18px; 
+    }
+    .left-detail p, .left-detail ul li { 
+        font-size: 14px; 
+    }
+
+    /* Footer*/
+    .footer {
+        flex-wrap: wrap;
+        padding: 10px 14px;
+        gap: 8px;
+        justify-content: center;
+    }
+    .footer span { 
+        font-size: 13px;
+        width: 100%;
+        text-align: center;
+    }
+    .footer-input { width: 140px; padding: 8px 12px; font-size: 13px; }
+    .btn-subscribe { font-size: 14px; padding: 8px 16px; }
+}
+
+/* ================================================
+   RESPONSIVE STYLES - Mobile Small
+   ================================================ */
+@media (max-width: 480px) {
+    #search-type, #location-type,
+    #salary-type, #benefits-type { 
+        width: 85px; 
+        font-size: 11px;
+    }
+    .sortby { 
+        width: 85px; 
+        font-size: 11px; 
+    }
+    .logo-job img {
+        width: 36px; 
+        height: 36px; 
+    }
+    .title-name h1 { 
+        font-size: 12px !important; 
+    }
+    .text-card h2 { 
+        font-size: 15px; 
+    }
+    .btn-job-apply,
+    .btn-job-apply2 {
+        padding: 5px 40px;
+        font-size: 11px; 
+    }
+}
